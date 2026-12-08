@@ -374,3 +374,114 @@ th {
   gap: 10px;
   margin-top: 20px;
 }
+
+
+/* OUR TEAM PAGE */
+.team-heading {
+  margin-bottom: 24px;
+}
+
+.team-eyebrow {
+  display: inline-block;
+  color: #2DD4BF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  margin-bottom: 8px;
+}
+
+.team-heading h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.team-heading p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.team-card {
+  background: linear-gradient(160deg, #1E293B 0%, #172235 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 26px 20px;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--main-hover);
+}
+
+.team-avatar {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 16px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0F766E, #4F46E5);
+  color: #FFFFFF;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(15, 118, 110, 0.2);
+}
+
+.team-role {
+  display: inline-block;
+  color: #6EE7B7;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.team-card h3 {
+  font-size: 1.02rem;
+  margin-bottom: 6px;
+}
+
+.team-nim {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  overflow-wrap: anywhere;
+}
+
+.team-divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 20px 0 14px;
+}
+
+.team-task-label {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  margin-bottom: 5px;
+}
+
+.team-task {
+  color: #2DD4BF;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .team-grid { grid-template-columns: 1fr; }
+  .team-heading h2 { font-size: 1.5rem; }
+  .content-area { padding: 16px; }
+}
