@@ -326,6 +326,8 @@ def delete_loan(loan_id):
     return jsonify({"message": "Record peminjaman dihapus"}), 200
 
 
+import os
+
 if __name__ == "__main__":
-    # Jalankan pada port 5000 (HTTP)
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port, debug=False)
