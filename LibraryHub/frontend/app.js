@@ -83,7 +83,8 @@ document.querySelectorAll(".nav-item").forEach((btn) => {
     document.querySelectorAll(".tab-section").forEach((sec) => sec.classList.add("hidden"));
     document.getElementById(`tab-${tab}`).classList.remove("hidden");
 
-    loadAllData();
+    // Tab Our Team berisi konten statis, jadi tidak perlu memanggil API backend.
+    if (tab !== "team") loadAllData();
   });
 });
 
